@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.7;
+  background-color: #f0f6ff;
+  color: #333;
+}
+
+.isi {
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 20px auto;
+  max-width: 1100px;
+  transition: all 0.3s ease;
+  animation: fadeIn 0.7s ease-in-out;
+  padding-bottom: 20px;
+}
+
+.isi:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.header {
+  background: #3b82f6;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.judul_header {
+  color: #fff;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 20px;
+}
+
+.isi_konten_kiri {
+  flex: 1 1 65%;
+}
+
+.isi_konten_kanan {
+  flex: 1 1 30%;
+  text-align: center;
+}
+
+.foto,
+.foto_kanan {
+  height: 160px;
+  width: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3b82f6;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto {
+  margin: 20px 20px 20px 0;
+  float: left;
+}
+
+.foto_kanan {
+  margin: 0 auto 20px auto;
+  display: block;
+}
+
+.foto:hover,
+.foto_kanan:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+}
+
+.nama {
+  margin: 30px 0 15px 0;
+  color: #2563eb;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.tentang {
+  margin-top: 10px;
+  clear: both;
+}
+
+.tentang p {
+  margin-bottom: 15px;
+  text-align: justify;
+  line-height: 1.8;
+}
+
+.instagram {
+  margin-top: 25px;
+}
+
+.instagram a {
+  display: inline-block;
+  padding: 12px 24px;
+  color: #2563eb;
+  border: 2px solid #3b82f6;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.instagram a:hover {
+  background-color: #3b82f6;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.footer {
+  background: #3b82f6;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer p {
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .foto {
+    float: none;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .nama {
+    text-align: center;
+    margin-top: 15px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
